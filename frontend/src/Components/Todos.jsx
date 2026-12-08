@@ -10,7 +10,7 @@ const Todos = () => {
 
   // fetch todos from backend
   let loadTodos = async () => {
-    let res = await fetch("http://127.0.0.1:8000/api/list/");
+    let res = await fetch("https://todo-app-qavw.onrender.com/api/list/");
     let data = await res.json();
     setTodos(data);
   };
@@ -19,7 +19,7 @@ const Todos = () => {
   }, []);
   // add todo function
   let addTodo = async () => {
-    await fetch("http://127.0.0.1:8000/api/add/", {
+    await fetch("https://todo-app-qavw.onrender.com/api/add/", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -31,7 +31,7 @@ const Todos = () => {
   };
   // update
   let updateTodo = async (id, title, completed) => {
-    await fetch(`http://127.0.0.1:8000/api/update/${id}/`, {
+    await fetch(`https://todo-app-qavw.onrender.com/api/update/${id}/`, {
       method: "PUT",
     });
     if (!completed) {
@@ -43,7 +43,7 @@ const Todos = () => {
   };
   // delete todo
   let deleteTodo = async (id, title) => {
-    await fetch(`http://127.0.0.1:8000/api/delete/${id}/`, {
+    await fetch(`https://todo-app-qavw.onrender.com/api/delete/${id}/`, {
       method: "DELETE",
     });
     alert(`🗑 "${title}"  deleted successfully!`);
