@@ -56,6 +56,8 @@ MIDDLEWARE = [
 ]
 CORS_ALLOWED_ORIGINS = [
     "https://todo-tasks-app01.netlify.app",
+    "https://todo-app-six-alpha-75.vercel.app",
+    "http://localhost:5173",
 ]
 
 ROOT_URLCONF = 'todo_app.urls'
